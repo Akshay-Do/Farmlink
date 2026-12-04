@@ -170,7 +170,7 @@ An admin must match **both** the reserved email and the `ADMIN` role to access `
 | `JWT_SECRET`        | Secret used to sign JWTs                      | **Set your own, always**             |
 | `CLIENT_URL`        | Allowed CORS origin                           | `http://localhost:3000`              |
 | `FRONTEND_URL`      | Base URL for Stripe success/cancel redirects  | `http://localhost:3000`              |
-| `STRIPE_SECRET_KEY` | Stripe secret key (use a `sk_test_...` key)   | none                                 |
+| `STRIPE_SECRET_KEY` | Stripe secret key (use a `sk_test_...` key)   | **Found in your Stripe account**     |
 
 ### Client (`client/.env`)
 
