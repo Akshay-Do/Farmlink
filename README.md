@@ -287,7 +287,3 @@ Base URL: `http://localhost:5000/api`
 | `/log-harvest`        | Log Harvest         | Submit a harvest pledge with map pin      |
 | `/farmer-portal`      | Farmer Portal       | Farmer dashboard and pledge history       |
 | `/admin`              | Admin Statistics    | Platform-wide statistics                  |
-
----
-
-© 2026 FarmLink Agro Logistics Technologies Ltd.
