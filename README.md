@@ -111,7 +111,7 @@ farmlink/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/farmlink.git
+git clone https://github.com/Akshay-Do/Farmlink.git
 cd farmlink
 ```
 
